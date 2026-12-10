@@ -1,0 +1,14 @@
+{
+  "name": "free-llm-radar",
+  "version": "1.0.0",
+  "description": "Агентное приложение: само находит бесплатные API нейросетей, предлагает подключить и даёт чат со всеми моделями",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/parser.test.js test/exec.test.js test/scheduler.test.js test/limits.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
